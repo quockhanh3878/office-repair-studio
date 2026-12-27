@@ -1,0 +1,27 @@
+# Local generated output, no user data in Git
+Synthetic-Lab-Runs/*
+!Synthetic-Lab-Runs/README.txt
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.zip
+*.xlsx
+*.xlsm
+*.docx
+*.docm
+*.pptx
+*.pptm
+*.json
+!Source/catalog.json
+!Source/fixtures/office-snapshot.json
+!Source/fixtures/v03/m365-windows-snapshot.json
+!Source/fixtures/v03/outlook-onedrive-snapshot.json
+!Source/fixtures/synthetic.xlsx
+!Source/fixtures/synthetic.docx
+!Source/fixtures/synthetic.pptx
+# Only the reviewed bundled synthetic files are permitted above.

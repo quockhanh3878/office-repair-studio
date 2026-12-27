@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "office": {
+    "installer_type": "click_to_run",
+    "inventory": {
+      "OfficePackageVersion": "16.0.10000.10000",
+      "OfficeProductReleaseIds": ["O365ProPlusRetail"]
+    },
+    "reported_version": "16.0.20000.20000",
+    "managed": true
+  },
+  "outlook": {"variant": "new", "issue": "search"},
+  "onedrive": {"sync_state": "pending", "unsynced_changes": true},
+  "teams": {"variant": "new", "issue": "missing_chat"},
+  "windows": {"update_state": "failed", "spooler_state": "unknown"}
+}

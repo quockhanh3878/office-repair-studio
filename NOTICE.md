@@ -1,0 +1,9 @@
+# Provenance and notices
+
+This codebase is an independent static diagnostic prototype developed through a new Python standard-library working copy and subsequent versioned iterations. The historical ExcelOptimizer project informed requirements; its source package, historical reports, private conversation links and fixtures are not distributed here. An exact AST comparison of substantial functions found no identical function bodies between the historical ExcelOptimizer source and this R14-derived code; that check is evidence of independent implementation, not a legal ownership determination.
+
+The repository cites Microsoft Support, Microsoft Learn and Python documentation URLs in an original diagnostic catalog. It does not bundle their documents. Microsoft, Office, Excel, Word, PowerPoint, Outlook, OneDrive and Windows are names used descriptively; this project is not affiliated with or endorsed by Microsoft. Python and Tkinter are runtime prerequisites, not included redistributables.
+
+The earlier private PowerPoint-native fixture is deliberately excluded: it contained default slide master/layout/theme material from a local native Office-generated document. The public source instead generates a six-XML-part synthetic package in code, with fixed package content and test-only text. No native Office template assets are shipped. Other bundled fixtures are generated test data; no user documents, customer records, account data or native host reports are included.
+
+The MIT license applies to the independently authored project source, original documentation and generated synthetic fixtures, with the project copyright attribution approved by the owner. It does not license any third-party materials, reference pages, Microsoft or other trademarked assets, or runtime prerequisites. No third-party ownership or rights are claimed.

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "outlook": {
+    "variant": "classic",
+    "account_kind": "pop",
+    "issue": "data_file",
+    "data_file_type": "pst",
+    "data_file_location": "local",
+    "pst_backup_state": "none"
+  },
+  "onedrive": {
+    "platform": "windows",
+    "account_kind": "work_school",
+    "scope": "onedrive",
+    "sync_state": "conflict",
+    "conflict_state": "present",
+    "unsynced_changes": true,
+    "cloud_copy_confirmed": false
+  }
+}
